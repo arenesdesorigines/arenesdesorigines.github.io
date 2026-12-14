@@ -1,36 +1,5 @@
 /* Arène des Origines · script unique, sans dépendance */
 
-/* ---------- Lien Google Play ----------
-   Le jour de la sortie, coller ici l'adresse de la fiche Google Play (https://play.google.com/store/apps/details?id=...). */
-const DOWNLOADS = {
-  play: "https://play.google.com/store/apps/details?id=com.amar.arenedesorigines",
-  apple: "https://apps.apple.com/fr/app/ar%C3%A8nes-des-origines/id6832243086"
-};
-
-(() => {
-  for (const [cle, url] of Object.entries(DOWNLOADS)) {
-    if (!/^https:\/\//.test(url)) continue;
-    document.querySelectorAll('[data-dl="' + cle + '"]').forEach(b => {
-      b.href = url;
-      b.target = "_blank";
-      const isApple = cle === "apple";
-      if (document.documentElement.lang === "en") {
-        b.textContent = isApple ? "Download on the App Store" : "Download on Google Play";
-      } else {
-        b.textContent = isApple ? "Télécharger sur l'App Store" : "Télécharger sur Google Play";
-      }
-      b.removeAttribute("aria-disabled");
-      b.hidden = false;
-      b.classList.remove("sec");
-      b.rel = "noopener";
-    });
-    document.querySelectorAll('[data-badge="' + cle + '"]').forEach(g => {
-      g.textContent = (document.documentElement.lang === "en") ? "Available" : "Déjà disponible";
-      g.className = "badge ok";
-    });
-  }
-})();
-
 /* Navigation sticky : repli au clavier, en dehors du menu et au changement de largeur. */
 (() => {
   const b = document.getElementById('burger'), m = document.getElementById('menu');
