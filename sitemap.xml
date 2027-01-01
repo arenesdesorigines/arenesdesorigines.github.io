@@ -32,4 +32,8 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://arenesdesorigines.github.io/en/aide/wifi-local.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arenesdesorigines.github.io/aide/wifi-local.html"/>
   </url>
+  <url>
+    <loc>https://arenesdesorigines.github.io/presse.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
 </urlset>
